@@ -1,0 +1,4 @@
+[submodule "darling"]
+	path = darling
+	url = https://github.com/Kreijstal/darling.git
+	branch = up/darling-pocket

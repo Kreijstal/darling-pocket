@@ -6,7 +6,7 @@
 #                        (make cydia: tools/make-cydia.sh) in it
 #
 # The APK pins the runtime archive's sha256, so build the archive first.
-DARLING ?= $(abspath ../vibedarling-darling)
+DARLING ?= $(abspath darling)
 NDK ?= $(HOME)/.local/share/android-neutral-test/sdk/ndk/android-ndk-r27c
 # The source-built APK tools aosp-pocket uses (manifest encoder, APK builder, signer).
 TOOLCHAIN ?= $(abspath ../helloworldandroid)
