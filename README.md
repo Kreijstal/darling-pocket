@@ -1,7 +1,7 @@
 # Darling Pocket
 
 An Android app that runs unmodified arm64 iOS apps on an arm64 phone, on
-[Darling](https://github.com/Kreijstal/darling) (branch `ios`). The plan is
+[Darling](https://github.com/Kreijstal/darling) (branch `master`). The plan is
 Darling's `docs/ios-pocket.md`; this is its phase 4, the APK.
 
 **Status: built, not yet run on a phone.** The APK builds, signs and passes
