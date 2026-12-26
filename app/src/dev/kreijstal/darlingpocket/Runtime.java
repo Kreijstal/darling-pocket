@@ -259,6 +259,8 @@ final class Runtime {
 
     /** {@code darling shell env ... command}, ready to start. */
     ProcessBuilder shell(String... command) {
+        new File(cache, "tmp").mkdirs();
+        new File(cache, "shm").mkdirs();
         List<String> args = new ArrayList<>();
         args.add(new File(nativeDir, "libdarling.so").getAbsolutePath());
         args.add("shell");
@@ -284,6 +286,7 @@ final class Runtime {
         env.put("LD_LIBRARY_PATH", nativeDir.getAbsolutePath());
         env.put("HOME", files.getAbsolutePath());
         env.put("TMPDIR", cache.getAbsolutePath());
+        env.put("DARLING_SHM_DIR", new File(cache, "shm").getAbsolutePath());
         // A crashing guest would leave a core of up to hundreds of MB in the container.
         env.put("DARLING_NO_CORE_DUMPS", "1");
         builder.directory(files);

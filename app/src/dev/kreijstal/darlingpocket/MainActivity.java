@@ -77,6 +77,8 @@ public final class MainActivity extends Activity {
         setContentView(scroll);
         if (saved == null && !runtime.installed())
             installRuntime();
+        if (PocketService.admin(this).getBoolean("enabled", false))
+            setAdmin(true, false);
     }
 
     @Override
